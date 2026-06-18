@@ -1,0 +1,79 @@
+# LLM & LangChain
+# =========================
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-chroma
+langchain-huggingface
+langchain-text-splitters
+# =========================
+# Vector Database
+# =========================
+chromadb
+
+# =========================
+# Embeddings
+# =========================
+sentence-transformers
+
+# =========================
+# RAG Utilities
+# =========================
+tiktoken
+unstructured
+
+# =========================
+# Web Scraping
+# =========================
+beautifulsoup4
+requests
+lxml
+
+# =========================
+# Speech-to-Text
+# =========================
+faster-whisper
+
+# =========================
+# Audio Recording
+# =========================
+sounddevice
+scipy
+numpy
+
+# =========================
+# Text-to-Speech
+# =========================
+edge-tts
+pygame
+
+# =========================
+# Frontend
+# =========================
+streamlit
+
+# =========================
+# Environment Variables
+# =========================
+python-dotenv
+
+# =========================
+# Data Handling
+# =========================
+pandas
+
+# =========================
+# Tokenizers & Transformers
+# =========================
+transformers
+
+# =========================
+# Async Support
+# =========================
+aiofiles
+
+# =========================
+# Progress Bars
+# =========================
+tqdm
